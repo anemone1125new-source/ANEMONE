@@ -557,7 +557,7 @@ body {
 
   /* 上部ロゴ */
   .logo-image{
-    width: 50%;
+    width: 80%;
     max-width: 300px;
   }
 
@@ -623,7 +623,7 @@ body {
   }
 
   .img{
-    width:100%;
+    width:120%;
     max-width:350px;
   }
 
